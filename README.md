@@ -30,7 +30,7 @@ I like projects that end with a link someone can actually open, so most of the o
     <td align="center" width="25%"><sub>EDUCATION</sub><br/><b>B.Sc. CSE (AI)</b><br/>BUBT · CGPA 3.71</td>
     <td align="center" width="25%"><sub>NOW</sub><br/><b>Student Researcher</b><br/>Cyber Research Hub, BUBT</td>
     <td align="center" width="25%"><sub>PAPERS</sub><br/><b>1 published · 2 accepted</b><br/>2 in progress</td>
-    <td align="center" width="25%"><sub>OPEN TO</sub><br/><b>Full-time roles</b><br/>Research · MSc/PhD</td>
+    <td align="center" width="25%"><sub>OPEN TO WORK</sub><br/><b>Full-time developer jobs</b><br/>Also research · MSc/PhD</td>
   </tr>
 </table>
 
