@@ -29,7 +29,7 @@ I like projects that end with a link someone can actually open, so most of the o
   <tr>
     <td align="center" width="25%"><sub>EDUCATION</sub><br/><b>B.Sc. CSE (AI)</b><br/>BUBT · CGPA 3.71</td>
     <td align="center" width="25%"><sub>NOW</sub><br/><b>Student Researcher</b><br/>Cyber Research Hub, BUBT</td>
-    <td align="center" width="25%"><sub>PAPERS</sub><br/><b>1 published · 2 accepted</b><br/>1 in progress</td>
+    <td align="center" width="25%"><sub>PAPERS</sub><br/><b>1 published · 2 accepted</b><br/>2 in progress</td>
     <td align="center" width="25%"><sub>OPEN TO</sub><br/><b>Full-time roles</b><br/>Research · MSc/PhD</td>
   </tr>
 </table>
@@ -168,6 +168,7 @@ I like projects that end with a link someone can actually open, so most of the o
 | A Decade of Healthcare Cyber Threats: Empirical Analysis, Evidence-Based Prioritisation, and AI Threat Model | ML4CS 2026 (Springer) | ![](https://img.shields.io/badge/accepted-7FA99B?style=flat-square) |
 | A Hierarchical Multi-View Graph Learning Framework for Malicious URL Detection | IEEE SPICSCON 2026 | ![](https://img.shields.io/badge/accepted-7FA99B?style=flat-square) |
 | From Vulnerability Catalogues to Adversary Behaviour: A Reproducible, Evidence-Graded Mapping Pipeline Across CVE, CWE, ATT&CK and ATLAS for Healthcare Cyber Defence | CSI Journal | ![](https://img.shields.io/badge/in_progress-94A3B8?style=flat-square) |
+| RT-DeepNIDS: A Real-Time Hybrid Network Intrusion Detection System for IT and IoT Environments (from my thesis) | Journal paper | ![](https://img.shields.io/badge/in_progress-94A3B8?style=flat-square) |
 | Optical Conveyance of Audio Signals: Pioneering Li-Fi Technology for High-Fidelity Data Transmission | J. of Energy Engineering and Thermodynamics, 2024 | ![](https://img.shields.io/badge/published-5F8575?style=flat-square) |
 
 I also wrote about XSS for the research hub's blog: [Understanding XSS in Depth: Practical Attacks & Analysis Using DVWA](https://cms.cyberresearch.bubt.edu.bd/understanding-xss-in-depth-practical-attacks-and-analysis-using-dvwa/)
